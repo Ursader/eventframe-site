@@ -125,6 +125,13 @@ section { padding: 120px 0; position: relative; }
 .step p { color: var(--dim); font-size: 15px; }
 .booth-hero { margin: 56px 0 0; }
 
+/* analytics */
+.an-shot { margin: 0; }
+.an-shot figcaption { margin-top: 18px; color: var(--dim); font-size: 15px; text-align: center; }
+.an-shot figcaption b { color: var(--text); font-weight: 600; }
+.an-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 56px; align-items: start; }
+@media (max-width: 980px) { .an-pair { grid-template-columns: 1fr; } }
+
 /* phones row */
 .phones { display: flex; gap: 28px; justify-content: center; align-items: flex-start; }
 .phones .phone { position: static; width: 250px; }

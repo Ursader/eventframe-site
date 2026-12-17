@@ -23,6 +23,7 @@
       <a href="#features">Features</a>
       <a href="#booth">Photo booth</a>
       <a href="#sales">Sales</a>
+      <a href="#analytics">Analytics</a>
       <a href="#network">Network</a>
       <a href="#modules">Modules</a>
       <a href="#plugins">Plugins</a>
@@ -96,6 +97,8 @@
           <h3>Network boot</h3><p>PCs and thin clients boot straight from the server into a viewing station. Nothing to install on them, and nothing left behind.</p></article>
         <article class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h10M4 17h7"/><path d="m15 15 2 2 4-4"/></svg></div>
           <h3>Events &amp; templates</h3><p>Run several events at once, each with its own look, products and stations. Templates make setting up your next wedding a one-minute job.</p></article>
+        <article class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></svg></div>
+          <h3>Analytics &amp; client recap</h3><p>See sessions, shares, leads and sales as they happen, then send your client a branded recap link with the numbers that justify the booking.</p></article>
       </div>
     </div>
   </section>
@@ -169,6 +172,47 @@
     </div>
     <div class="wrap" style="margin-top: 72px">
       <div class="glow rv"><div class="shot"><img src="assets/img/admin-shop.jpg" alt="Shop settings with products, bundles and promo codes" loading="lazy" width="1920" height="1200"></div></div>
+    </div>
+  </section>
+
+  <!-- analytics -->
+  <section class="booth" id="analytics">
+    <div class="wrap">
+      <div class="head center rv">
+        <span class="eyebrow">Analytics &amp; client recap</span>
+        <h2>Numbers that <span class="grad">sell the next booking</span></h2>
+        <p class="lead">Eventframe keeps count of every booth session, share, lead and sale while the party runs. Watch it live, then hand your client a recap that proves the booth was worth it.</p>
+      </div>
+      <figure class="an-shot glow rv">
+        <div class="shot"><img src="assets/img/analytics-overview.jpg" alt="The Analytics page with headline numbers and the engagement funnel for a wedding" loading="lazy" width="1920" height="915"></div>
+        <figcaption><b>The whole event at a glance.</b> Sessions, shares, leads, revenue, participation against expected guests and cost per lead, plus a funnel from photo taken to paid order.</figcaption>
+      </figure>
+      <div class="an-pair">
+        <figure class="an-shot rv">
+          <div class="shot"><img src="assets/img/analytics-activity.jpg" alt="Activity over time and a peak-times heatmap" loading="lazy" width="1920" height="542"></div>
+          <figcaption><b>When guests were busiest.</b> Activity every 15 minutes and a heatmap of peak times, so you know when to staff the booth.</figcaption>
+        </figure>
+        <figure class="an-shot rv">
+          <div class="shot"><img src="assets/img/analytics-booth.jpg" alt="Booth layouts, frames, backgrounds, filters and how guests got their photos" loading="lazy" width="1920" height="849"></div>
+          <figcaption><b>What guests loved.</b> Favourite layouts, frames, backgrounds and filters, walk-aways and retakes, and how photos reached phones.</figcaption>
+        </figure>
+      </div>
+      <div class="an-pair">
+        <figure class="an-shot rv">
+          <div class="shot"><img src="assets/img/analytics-sales.jpg" alt="Sales analytics with revenue over time, product mix, deals, payment methods and revenue by station" loading="lazy" width="1920" height="942"></div>
+          <figcaption><b>Where the money came from.</b> Revenue over time, product mix, bundles and promo codes, payment methods and revenue by station.</figcaption>
+        </figure>
+        <figure class="an-shot rv">
+          <div class="shot"><img src="assets/img/analytics-recap.jpg" alt="A client recap page for a wedding with key numbers, charts and most-shared photos" loading="lazy" width="1920" height="1867"></div>
+          <figcaption><b>A recap your client can keep.</b> One private link with the highlights and their favourite photos. It prints to a tidy PDF and exports to CSV.</figcaption>
+        </figure>
+      </div>
+      <ul class="ticks" style="max-width: 820px; margin: 56px auto 0">
+        <li><span><b>Live during the event,</b> or for any range afterwards, per event or across all of them.</span></li>
+        <li><span><b>Private by design.</b> Reports count activity; guest names and email addresses never appear in them or in the recap.</span></li>
+        <li><span><b>Works with history.</b> Orders, booth sessions and shares from before you upgraded are counted too.</span></li>
+        <li><span><b>Scriptable.</b> Plugins can read the same summary with <code>analytics.summary()</code>.</span></li>
+      </ul>
     </div>
   </section>
 
@@ -357,6 +401,7 @@
         <details><summary>Can Eventframe print?</summary><p>Yes. Turn on the Print queue module, pick a Windows printer and paper size, and paid orders print automatically. You can also send any photo to the printer from the Photos page.</p></details>
         <details><summary>What does network boot need?</summary><p>PCs or thin clients that can boot from the network (PXE), a wired connection to the server, and the boot files placed in the folder the console shows. They start straight into the web viewing station with nothing installed.</p></details>
         <details><summary>Do guests need the venue's Wi-Fi?</summary><p>No. The Wi-Fi hotspot module hosts a network from the server PC using Windows Mobile Hotspot. Its captive portal stops phones from complaining about having no internet and takes guests straight to Eventframe.</p></details>
+        <details><summary>What does the client recap show?</summary><p>Headline numbers such as sessions, shares, leads and sales, when guests were busiest, favourite booth styles and the most-shared photos, with your notes. It's a private link you create per event and can revoke at any time, and it never includes guest names or email addresses.</p></details>
         <details><summary>Where do my photos go?</summary><p>They stay on your PC in a folder you choose. Nothing is uploaded to a cloud service, and originals are never changed.</p></details>
       </div>
     </div>
